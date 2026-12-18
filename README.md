@@ -28,48 +28,21 @@
 
 ---
 
+
 ## 01 // About Me
 
-```javascript
-const palraj = {
-    name: "Palraj Thevar",
-    location: "Mumbai, India",
-    education: "Master of Computer Applications",
-    graduation: 2027,
+<div align="center">
 
-    interests: [
-        "Full-Stack Development",
-        "Software Security",
-        "Modern UI/UX",
-        "Cloud Technologies"
-    ],
+<img width="100%" src="./assets/about-me.svg" alt="About Palraj Thevar"/>
 
-    currentlyLearning: [
-        "Advanced JavaScript",
-        "Backend Development",
-        "MERN Stack"
-    ],
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1500&color=22D3EE&center=true&vCenter=true&width=650&lines=Turning+Ideas+Into+Applications;Passionate+About+Clean+Code;Exploring+AI+and+Software+Security;Always+Learning.+Always+Building." alt="Developer interests"/>
 
-    openTo: [
-        "Software Development Opportunities",
-        "Full-Stack Development Roles",
-        "Collaborative Projects"
-    ],
+</div>
 
-    mindset: "Build. Learn. Evolve."
-};
-```
-
-I am an MCA student passionate about building modern,
-user-friendly web applications. I enjoy exploring new
-technologies, solving problems and transforming ideas
-into functional software.
-
-My interests include full-stack development, database
-management, API integration, software security and
-modern user interface design.
+I'm an MCA student with hands-on experience in full-stack development, RESTful APIs, database management and software security through individual and collaborative academic projects.
 
 ---
+
 
 ## 02 // Technology Stack
 
